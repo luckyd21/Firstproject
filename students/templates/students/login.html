@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+</head>
+<body>
+<form method="POST">
+    {% csrf_token %}
+    <p style="color:red;">{{form.error}}</p>
+    <label>Username:</label>
+    <input type="text" name="username"><br><br>
+    <label>Password</label>
+    <input type="password"name="password"><br><br>
+    <button type="submit">Login</button>
+</form>
+<a href="{% url 'register'%}">Create Account</a>
+
+</body>
+</html>

@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>User Profile</title>
+</head>
+<body>
+<p><b>Username:</b> {{request.user.username}}</p>
+<p><b>Email:</b>{{request.user.email}}</p>
+<p><b>Date Joined</b>{{request.user.date_jopined}}</p>
+<a hre="{%url 'logout'%}">Logout</a>
+
+</body>
+</html>

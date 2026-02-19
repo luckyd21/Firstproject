@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<p>Hi{{user.username}},</p>
+<p>Click the link below to activate your account:</p>
+<p>
+    <a href="http://{{domain}}{%url 'activate' uid token%}">Activate Account</a>
+</p>
+
+</body>
+</html>

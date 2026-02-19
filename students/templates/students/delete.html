@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Delete</title>
+</head>
+<body>
+<h2>Are sure you want to delete{{student.name}}?</h2>
+<form method ="POST" action="{%url 'student_delete' student.id%}">
+    {%csrf_token%}
+    <input type="submit" value="DELETE NOW">
+</form>
+<a href = "{%url 'student_list'%}">Cancel</a>
+</body>
+</html>
